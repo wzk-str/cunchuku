@@ -1,0 +1,6 @@
+﻿INFO: Application started
+DEBUG: Debug message here
+INFO: Processing data
+TRACE: Trace level log
+WARNING: Something might be wrong
+INFO: Application finished

@@ -1,0 +1,4 @@
+filter_keywords:
+  - DEBUG
+  - TRACE
+  - VERBOSE
