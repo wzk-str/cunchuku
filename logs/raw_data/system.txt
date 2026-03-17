@@ -1,0 +1,5 @@
+﻿System log entry 1
+DEBUG: Some debug info
+System log entry 2
+TRACE: Tracing...
+System log entry 3
