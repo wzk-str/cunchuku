@@ -1,0 +1,8 @@
+# 日志清洗工具配置文件
+
+# 过滤关键词列表 - 包含这些关键词的行将被移除
+filter_keywords:
+  - "DEBUG"
+  - "TRACE"
+  - "debug"
+  - "trace"

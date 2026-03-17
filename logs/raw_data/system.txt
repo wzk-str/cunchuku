@@ -1,0 +1,9 @@
+2024-01-15 09:00:00 INFO System boot initiated
+2024-01-15 09:00:05 TRACE Loading kernel modules
+2024-01-15 09:00:10 DEBUG Memory check: 16GB available
+2024-01-15 09:00:15 INFO All systems operational
+2024-01-15 09:00:20 DEBUG Network interface eth0 up
+2024-01-15 09:00:25 TRACE Initializing device drivers
+2024-01-15 09:00:30 INFO System ready for use
+2024-01-15 09:00:35 WARNING High CPU usage detected
+2024-01-15 09:00:40 INFO CPU usage normalized

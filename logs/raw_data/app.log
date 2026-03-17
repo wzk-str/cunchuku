@@ -1,0 +1,12 @@
+2024-01-15 10:30:00 INFO Application started successfully
+2024-01-15 10:30:05 DEBUG Initializing database connection
+2024-01-15 10:30:10 DEBUG Connection pool size: 10
+2024-01-15 10:30:15 INFO User login: user123
+2024-01-15 10:30:20 TRACE Entering function: process_request
+2024-01-15 10:30:25 INFO Processing request ID: 456
+2024-01-15 10:30:30 TRACE Exiting function: process_request
+2024-01-15 10:30:35 DEBUG Query executed in 12ms
+2024-01-15 10:30:40 INFO Request completed successfully
+2024-01-15 10:30:45 ERROR Failed to connect to cache server
+2024-01-15 10:30:50 DEBUG Retrying connection attempt 1
+2024-01-15 10:30:55 INFO Cache connection restored
