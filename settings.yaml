@@ -1,0 +1,11 @@
+input_dir: ./logs/raw_data/
+output_dir: ./logs/archived_clean/
+filter_keywords:
+  - DEBUG
+  - TRACE
+  - VERBOSE
+file_extensions:
+  - .log
+  - .txt
+protected_files:
+  - system_lock.dat
